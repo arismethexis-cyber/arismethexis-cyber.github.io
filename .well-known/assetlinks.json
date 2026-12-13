@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.arismethexis.learngreek",
+        "sha256_cert_fingerprints": ["E9:58:A1:26:65:CF:6C:C5:A8:84:EB:48:E9:19:72:8D:2C:71:BF:D1:3F:51:0B:5E:49:EA:35:A0:EE:8B:BA:B6"]
+      }
+    }]
